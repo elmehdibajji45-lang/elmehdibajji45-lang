@@ -2,9 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e293b,100:0ea5e9&height=210&section=header&text=El%20Mehdi%20Bajji&fontSize=46&fontColor=f8fafc&animation=fadeIn&fontAlignY=38&desc=Digital%20%26%20AI%20Engineering%20%E2%80%A2%20Healthcare%20AI%20%26%20Open-Source%20Contributor&descAlignY=60&descSize=17" width="100%" />
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3200&pause=900&color=38BDF8&center=true&vCenter=true&width=720&lines=Building+Offline+Medical+Imaging+AI+(MedVision-Quant+2027);19%2B+Merged+Open-Source+PRs+Across+Python%2C+TS+%26+CI%2FCD;Open+to+International+AI+%26+Healthcare+Engineering+Internships" alt="Typing SVG" />
-</a>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=900&color=38BDF8&center=true&vCenter=true&width=720&lines=Building+Offline+Medical+Imaging+AI;19%2B+Merged+Open-Source+PRs;Open+to+AI+and+Healthcare+Internships" alt="Typing SVG" />
 
 <p>
   <img src="https://komarev.com/ghpvc/?username=elmehdibajji45-lang&color=0ea5e9&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile Views" />
@@ -71,7 +69,7 @@
 </p>
 
 <p>
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=elmehdibajji45-lang&theme=tokyo-night&hide_border=true&area=true" alt="GitHub Activity Graph" width="100%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=elmehdibajji45-lang&theme=tokyonight" alt="GitHub Activity Summary" width="100%" />
 </p>
 
 <picture>
