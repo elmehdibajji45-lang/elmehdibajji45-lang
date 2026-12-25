@@ -1,15 +1,131 @@
-### Hi, I'm El Mehdi Bajji 👋
+<div align="center">
 
-Python & Node.js Backend Developer focused on **automation, APIs, Telegram bots, testing, and open-source tooling**.
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e293b,100:0ea5e9&height=210&section=header&text=El%20Mehdi%20Bajji&fontSize=46&fontColor=f8fafc&animation=fadeIn&fontAlignY=38&desc=Digital%20%26%20AI%20Engineering%20%E2%80%A2%20Healthcare%20AI%20%26%20Open-Source%20Contributor&descAlignY=60&descSize=17" width="100%" />
 
-- 🔧 **Stack:** Python · TypeScript / Node.js · Express · FastAPI · SQLite / PostgreSQL · Playwright · pytest / Vitest · GitHub Actions
-- 🚀 **Open-Source Contributions:**
-  - [CareConstellation/Heliora#428](https://github.com/CareConstellation/Heliora/pull/428) — Contributor onboarding docs & link validation (**Merged**)
-  - [study8677/repobrain#269](https://github.com/study8677/repobrain/pull/269) — Isolated CLI decision-log tests
-  - [study8677/Readme.skill#27](https://github.com/study8677/Readme.skill/pull/27) — Yearly report SVG accessibility & metrics tests
-  - [study8677/architecture-copilot#14](https://github.com/study8677/architecture-copilot/pull/14) & [#15](https://github.com/study8677/architecture-copilot/pull/15) — Inventory clarity & quality-gate fixture validation
-  - [neomjs/create-app#118](https://github.com/neomjs/create-app/pull/118) — CLI README accuracy fixes
-  - [Orbit-xyz/Orbit#542](https://github.com/Orbit-xyz/Orbit/pull/542) & [#543](https://github.com/Orbit-xyz/Orbit/pull/543) — Read-only credential verification & oracle rate max-age enforcement
-  - [safetrustcr/backend-SafeTrust#980](https://github.com/safetrustcr/backend-SafeTrust/pull/980) & [#981](https://github.com/safetrustcr/backend-SafeTrust/pull/981) — GitHub Actions hardening & `SECURITY.md`
-  - [liana-banyan/librarian-mcp#58](https://github.com/liana-banyan/librarian-mcp/pull/58) — `tiktoken` special-token handling fix & tests
-- 💬 **Available for:** Freelance Python/Node.js scripts, Telegram bots, web scrapers, backend fixes, and open-source bounties.
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3200&pause=900&color=38BDF8&center=true&vCenter=true&width=720&lines=Building+Offline+Medical+Imaging+AI+(MedVision-Quant+2027);19%2B+Merged+Open-Source+PRs+Across+Python%2C+TS+%26+CI%2FCD;Open+to+International+AI+%26+Healthcare+Engineering+Internships" alt="Typing SVG" />
+</a>
+
+<p>
+  <img src="https://komarev.com/ghpvc/?username=elmehdibajji45-lang&color=0ea5e9&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile Views" />
+  <img src="https://img.shields.io/github/followers/elmehdibajji45-lang?color=1e293b&labelColor=0f172a&style=for-the-badge&logo=github" alt="Followers" />
+  <img src="https://img.shields.io/badge/Open_to-AI_%2F_Healthcare_Internships-10b981?style=for-the-badge&logo=target&logoColor=white" alt="Internships" />
+</p>
+
+</div>
+
+---
+
+### About Me
+
+- **Digital & AI Engineering Student** based in **Morocco**, focused on **Healthcare AI**, **Edge-Quantized Medical Imaging**, and **Reliable Production Software**.
+- **Flagship Build:** [MedVision-Quant-2027](https://github.com/elmehdibajji45-lang/MedVision-Quant-2027) — 100% offline multi-modal medical imaging, 4D predictive digital twin & edge-quantized clinical workstation engineered to run on 4GB VRAM GPUs.
+- **Open-Source Track Record:** **19+ merged pull requests** across Python, TypeScript/JavaScript, Rust tooling, CI/CD security, and developer SDKs.
+
+---
+
+### Tech Stack
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>Languages</strong><br /><br />
+      <img src="https://skillicons.dev/icons?i=python,ts,js,cpp,bash&theme=dark" alt="Languages" />
+    </td>
+    <td width="50%" valign="top">
+      <strong>AI / ML & Scientific Computing</strong><br /><br />
+      <img src="https://skillicons.dev/icons?i=pytorch,sklearn,opencv,anaconda&theme=dark" alt="AI and ML" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>Backend, Web & APIs</strong><br /><br />
+      <img src="https://skillicons.dev/icons?i=fastapi,nodejs,nextjs,react,tailwind&theme=dark" alt="Backend and Web" />
+    </td>
+    <td width="50%" valign="top">
+      <strong>DevOps, CI/CD & Tooling</strong><br /><br />
+      <img src="https://skillicons.dev/icons?i=docker,githubactions,git,linux,pytest,vitest&theme=dark" alt="DevOps and Testing" />
+    </td>
+  </tr>
+</table>
+
+---
+
+### GitHub Analytics & Engineering Velocity
+
+<div align="center">
+
+<table>
+  <tr>
+    <td width="55%" align="center">
+      <img src="https://github-stats-extended.vercel.app/api?username=elmehdibajji45-lang&include_all_commits=true&show=reviews,discussions_started,discussions_answered,prs_merged,prs_merged_percentage&rank_icon=percentile&show_icons=true&hide_border=true&theme=tokyonight" alt="Extended GitHub Stats" width="100%" />
+    </td>
+    <td width="45%" align="center">
+      <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=elmehdibajji45-lang&layout=compact&hide_border=true&theme=tokyonight" alt="Top Languages" width="100%" />
+    </td>
+  </tr>
+</table>
+
+<p>
+  <img src="https://streak-stats.demolab.com/?user=elmehdibajji45-lang&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+</p>
+
+<p>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=elmehdibajji45-lang&theme=tokyo-night&hide_border=true&area=true" alt="GitHub Activity Graph" width="100%" />
+</p>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/elmehdibajji45-lang/elmehdibajji45-lang/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/elmehdibajji45-lang/elmehdibajji45-lang/output/github-snake.svg" />
+  <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/elmehdibajji45-lang/elmehdibajji45-lang/output/github-snake-dark.svg" width="100%" />
+</picture>
+
+</div>
+
+---
+
+### Featured Work
+
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <h3>MedVision-Quant 2027</h3>
+      <p>100% offline multi-modal medical imaging workstation featuring 4D predictive digital twin modeling and edge-quantized inference tuned for 4GB VRAM consumer GPUs.</p>
+      <img src="https://img.shields.io/badge/Python-3670A0?style=flat&logo=python&logoColor=ffdd54" />
+      <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white" />
+      <img src="https://img.shields.io/badge/Edge_Quantization-0ea5e9?style=flat" />
+      <img src="https://img.shields.io/badge/Healthcare_AI-10b981?style=flat" />
+      <br /><br />
+      <a href="https://github.com/elmehdibajji45-lang/MedVision-Quant-2027">&rarr; View Repository</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>Open-Source Engineering (19+ Merged PRs)</h3>
+      <p>Production fixes, security redaction, input boundary validation, CLI reliability, and CI/CD hardening shipped across 17+ active open-source repositories.</p>
+      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white" />
+      <img src="https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white" />
+      <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white" />
+      <img src="https://img.shields.io/badge/Pytest_%26_Vitest-8b5cf6?style=flat" />
+      <br /><br />
+      <a href="https://github.com/pulls?q=is%3Apr+author%3Aelmehdibajji45-lang+is%3Amerged">&rarr; Browse All Merged PRs</a>
+    </td>
+  </tr>
+</table>
+
+---
+
+### Selected Merged Open-Source Contributions
+
+| Repository | Pull Request | Focus |
+| :--- | :--- | :--- |
+| `Siddhant-K-code/agent-trace` | [#879](https://github.com/Siddhant-K-code/agent-trace/pull/879) | Security redaction for Docker Hub access tokens (`dckr_pat_`, `dckr_oat_`) |
+| `safetrustcr/backend-SafeTrust` | [#980](https://github.com/safetrustcr/backend-SafeTrust/pull/980) | CI/CD job timeouts & PR-safe concurrency across all workflows |
+| `mohmad-dev/egypt-id-js` | [#18](https://github.com/mohmad-dev/egypt-id-js/pull/18) | TypeScript `getAge` helper with full Vitest & `tsc` verification |
+| `onkardongare/Smart_Climate_Engine` | [#32](https://github.com/onkardongare/Smart_Climate_Engine/pull/32) | API boundary validation for `SimulateInput` |
+| `cryptuon/switchboard` | [#68](https://github.com/cryptuon/switchboard/pull/68) | Derive demo CLI networks dynamically from `ConnectorFactory` registry |
+| `codepacct/codepact-action` | [#111](https://github.com/codepacct/codepact-action/pull/111) | `annotate-warnings` input for GitHub Action error filtering |
+| `sharjeelfaiq/superbstring` | [#59](https://github.com/sharjeelfaiq/superbstring/pull/59) | Fix mid-line & extended backtick fences in `extractCodeBlocks` |
+| `fukubie/Nabeh` | [#129](https://github.com/fukubie/Nabeh/pull/129) / [#130](https://github.com/fukubie/Nabeh/pull/130) | Surface exact UI save errors & clean meeting file paths |
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e293b,100:0ea5e9&height=110&section=footer" width="100%" />
+</div>
