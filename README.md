@@ -5,6 +5,7 @@
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=900&color=38BDF8&center=true&vCenter=true&width=720&lines=Building+Offline+Medical+Imaging+AI;19%2B+Merged+Open-Source+PRs;Open+to+AI+and+Healthcare+Internships" alt="Typing SVG" />
 
 <p>
+  <a href="https://elmehdibajji45-lang.github.io"><img src="https://img.shields.io/badge/Portfolio-elmehdibajji45--lang.github.io-0ea5e9?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
   <img src="https://komarev.com/ghpvc/?username=elmehdibajji45-lang&color=0ea5e9&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile Views" />
   <img src="https://img.shields.io/github/followers/elmehdibajji45-lang?color=1e293b&labelColor=0f172a&style=for-the-badge&logo=github" alt="Followers" />
   <img src="https://img.shields.io/badge/Open_to-AI_%2F_Healthcare_Internships-10b981?style=for-the-badge&logo=target&logoColor=white" alt="Internships" />
