@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/header.svg" alt="El Mehdi Bajji" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e293b,100:0ea5e9&height=200&section=header&text=El%20Mehdi%20Bajji&fontSize=46&fontColor=f8fafc&fontAlignY=38&desc=Healthcare%20AI%20and%20Open-Source%20Engineering&descAlignY=60&descSize=18" width="100%" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=900&color=38BDF8&center=true&vCenter=true&width=720&lines=Building+Offline+Medical+Imaging+AI;19%2B+Merged+Open-Source+PRs;Open+to+AI+and+Healthcare+Internships" alt="Typing SVG" />
 
@@ -123,3 +123,7 @@
 | `codepacct/codepact-action` | [#111](https://github.com/codepacct/codepact-action/pull/111) | `annotate-warnings` input for GitHub Action error filtering |
 | `sharjeelfaiq/superbstring` | [#59](https://github.com/sharjeelfaiq/superbstring/pull/59) | Fix mid-line & extended backtick fences in `extractCodeBlocks` |
 | `fukubie/Nabeh` | [#129](https://github.com/fukubie/Nabeh/pull/129) / [#130](https://github.com/fukubie/Nabeh/pull/130) | Surface exact UI save errors & clean meeting file paths |
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e293b,100:0ea5e9&height=110&section=footer" width="100%" />
+</div>
