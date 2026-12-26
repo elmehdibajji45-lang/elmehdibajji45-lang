@@ -57,26 +57,26 @@
 <table>
   <tr>
     <td width="55%" align="center">
-      <img src="https://github-stats-extended.vercel.app/api?username=elmehdibajji45-lang&include_all_commits=true&show=reviews,discussions_started,discussions_answered,prs_merged,prs_merged_percentage&rank_icon=percentile&show_icons=true&hide_border=true&theme=tokyonight" alt="Extended GitHub Stats" width="100%" />
+      <img src="https://github-stats-extended.vercel.app/api?username=elmehdibajji45-lang&include_all_commits=true&show=reviews,discussions_started,discussions_answered,prs_merged,prs_merged_percentage&rank_icon=percentile&show_icons=true&hide_border=true&theme=tokyonight&cache_seconds=1800&v=20261226" alt="Extended GitHub Stats" width="100%" />
     </td>
     <td width="45%" align="center">
-      <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=elmehdibajji45-lang&layout=compact&hide_border=true&theme=tokyonight" alt="Top Languages" width="100%" />
+      <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=elmehdibajji45-lang&layout=compact&hide_border=true&theme=tokyonight&cache_seconds=1800&v=20261226" alt="Top Languages" width="100%" />
     </td>
   </tr>
 </table>
 
 <p>
-  <img src="https://streak-stats.demolab.com/?user=elmehdibajji45-lang&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com/?user=elmehdibajji45-lang&theme=tokyonight&hide_border=true&v=20261226" alt="GitHub Streak" />
 </p>
 
 <p>
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=elmehdibajji45-lang&theme=tokyonight" alt="GitHub Activity Summary" width="100%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=elmehdibajji45-lang&theme=tokyonight&v=20261226" alt="GitHub Activity Summary" width="100%" />
 </p>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/elmehdibajji45-lang/elmehdibajji45-lang/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/elmehdibajji45-lang/elmehdibajji45-lang/output/github-snake.svg" />
-  <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/elmehdibajji45-lang/elmehdibajji45-lang/output/github-snake-dark.svg" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/elmehdibajji45-lang/elmehdibajji45-lang/output/github-snake-dark.svg?v=20261226" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/elmehdibajji45-lang/elmehdibajji45-lang/output/github-snake.svg?v=20261226" />
+  <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/elmehdibajji45-lang/elmehdibajji45-lang/output/github-snake-dark.svg?v=20261226" width="100%" />
 </picture>
 
 </div>
@@ -116,6 +116,10 @@
 
 | Repository | Pull Request | Focus |
 | :--- | :--- | :--- |
+| `blixtrade/multichain-rug-checker` | [#9](https://github.com/blixtrade/multichain-rug-checker/pull/9) / [#10](https://github.com/blixtrade/multichain-rug-checker/pull/10) | Add Abstract & Unichain registries + `--stdin` batch pipeline |
+| `Rynia/wirepulse` | [#55](https://github.com/Rynia/wirepulse/pull/55) | Mermaid subroutine `[[ ]]` & double-circle `((( )))` parser support |
+| `saftman/streamkit` | [#11](https://github.com/saftman/streamkit/pull/11) | CLI integration tests for `brb --out`, `--image`, and exit codes |
+| `harsha6107/mcp-hitl-guard` | [#96](https://github.com/harsha6107/mcp-hitl-guard/pull/96) | Fail-closed security guard on non-string `workspace_param` |
 | `Siddhant-K-code/agent-trace` | [#879](https://github.com/Siddhant-K-code/agent-trace/pull/879) | Security redaction for Docker Hub access tokens (`dckr_pat_`, `dckr_oat_`) |
 | `safetrustcr/backend-SafeTrust` | [#980](https://github.com/safetrustcr/backend-SafeTrust/pull/980) | CI/CD job timeouts & PR-safe concurrency across all workflows |
 | `mohmad-dev/egypt-id-js` | [#18](https://github.com/mohmad-dev/egypt-id-js/pull/18) | TypeScript `getAge` helper with full Vitest & `tsc` verification |
