@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e293b,100:0ea5e9&height=200&section=header&text=El%20Mehdi%20Bajji&fontSize=46&fontColor=f8fafc&fontAlignY=38&desc=Healthcare%20AI%20and%20Open-Source%20Engineering&descAlignY=60&descSize=18" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=900&color=38BDF8&center=true&vCenter=true&width=720&lines=Building+Offline+Medical+Imaging+AI;32%2B+Merged+Open-Source+PRs;Open+to+AI+and+Healthcare+Internships" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=900&color=38BDF8&center=true&vCenter=true&width=720&lines=Building+Offline+Medical+Imaging+AI;41%2B+Merged+Open-Source+PRs;Open+to+AI+and+Healthcare+Internships" alt="Typing SVG" />
 
 <p>
   <a href="https://elmehdibajji45-lang.github.io"><img src="https://img.shields.io/badge/Portfolio-elmehdibajji45--lang.github.io-0ea5e9?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
@@ -19,7 +19,7 @@
 
 - **Digital & AI Engineering Student** based in **Morocco**, focused on **Healthcare AI**, **Edge-Quantized Medical Imaging**, and **Reliable Production Software**.
 - **Flagship Build:** [MedVision-Quant-2027](https://github.com/elmehdibajji45-lang/MedVision-Quant-2027) — 100% offline multi-modal medical imaging, 4D predictive digital twin & edge-quantized clinical workstation engineered to run on 4GB VRAM GPUs.
-- **Open-Source Track Record:** **32+ merged pull requests** across Python, TypeScript/JavaScript, Rust tooling, CI/CD security, and developer SDKs.
+- **Open-Source Track Record:** **41+ merged pull requests** across Python, TypeScript/JavaScript, Rust tooling, CI/CD security, and developer SDKs.
 
 ---
 
@@ -57,26 +57,26 @@
 <table>
   <tr>
     <td width="55%" align="center">
-      <img src="https://github-stats-extended.vercel.app/api?username=elmehdibajji45-lang&include_all_commits=true&show=reviews,discussions_started,discussions_answered,prs_merged,prs_merged_percentage&rank_icon=percentile&show_icons=true&hide_border=true&theme=tokyonight&cache_seconds=1800&v=20261226" alt="Extended GitHub Stats" width="100%" />
+      <img src="https://github-stats-extended.vercel.app/api?username=elmehdibajji45-lang&include_all_commits=true&show=reviews,discussions_started,discussions_answered,prs_merged,prs_merged_percentage&rank_icon=percentile&show_icons=true&hide_border=true&theme=tokyonight&cache_seconds=1800&v=20261226-2025" alt="Extended GitHub Stats" width="100%" />
     </td>
     <td width="45%" align="center">
-      <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=elmehdibajji45-lang&layout=compact&hide_border=true&theme=tokyonight&cache_seconds=1800&v=20261226" alt="Top Languages" width="100%" />
+      <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=elmehdibajji45-lang&layout=compact&hide_border=true&theme=tokyonight&cache_seconds=1800&v=20261226-2025" alt="Top Languages" width="100%" />
     </td>
   </tr>
 </table>
 
 <p>
-  <img src="https://streak-stats.demolab.com/?user=elmehdibajji45-lang&theme=tokyonight&hide_border=true&v=20261226" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com/?user=elmehdibajji45-lang&theme=tokyonight&hide_border=true&v=20261226-2025" alt="GitHub Streak" />
 </p>
 
 <p>
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=elmehdibajji45-lang&theme=tokyonight&v=20261226" alt="GitHub Activity Summary" width="100%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=elmehdibajji45-lang&theme=tokyonight&v=20261226-2025" alt="GitHub Activity Summary" width="100%" />
 </p>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/elmehdibajji45-lang/elmehdibajji45-lang/output/github-snake-dark.svg?v=20261226" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/elmehdibajji45-lang/elmehdibajji45-lang/output/github-snake.svg?v=20261226" />
-  <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/elmehdibajji45-lang/elmehdibajji45-lang/output/github-snake-dark.svg?v=20261226" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/elmehdibajji45-lang/elmehdibajji45-lang/output/github-snake-dark.svg?v=20261226-2025" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/elmehdibajji45-lang/elmehdibajji45-lang/output/github-snake.svg?v=20261226-2025" />
+  <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/elmehdibajji45-lang/elmehdibajji45-lang/output/github-snake-dark.svg?v=20261226-2025" width="100%" />
 </picture>
 
 </div>
@@ -98,8 +98,8 @@
       <a href="https://github.com/elmehdibajji45-lang/MedVision-Quant-2027">&rarr; View Repository</a>
     </td>
     <td width="50%" valign="top">
-      <h3>Open-Source Engineering (32+ Merged PRs)</h3>
-      <p>Production fixes, security redaction, input boundary validation, CLI reliability, and CI/CD hardening shipped across 28+ active open-source repositories.</p>
+      <h3>Open-Source Engineering (41+ Merged PRs)</h3>
+      <p>Production fixes, security redaction, input boundary validation, CLI reliability, and CI/CD hardening shipped across 40+ active open-source repositories.</p>
       <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white" />
       <img src="https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white" />
       <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white" />
@@ -117,7 +117,9 @@
 | Repository | Pull Request | Focus |
 | :--- | :--- | :--- |
 | `blixtrade/multichain-rug-checker` | [#9](https://github.com/blixtrade/multichain-rug-checker/pull/9) / [#10](https://github.com/blixtrade/multichain-rug-checker/pull/10) | Add Abstract & Unichain registries + `--stdin` batch pipeline |
-| `Rynia/wirepulse` | [#55](https://github.com/Rynia/wirepulse/pull/55) | Mermaid subroutine `[[ ]]` & double-circle `((( )))` parser support |
+| `mikomiel/merge-guard` | [#214](https://github.com/mikomiel/merge-guard/pull/214) / [#232](https://github.com/mikomiel/merge-guard/pull/232) / [#233](https://github.com/mikomiel/merge-guard/pull/233) | Python 3.11+ CLI guard, boolean run ID rejection & refusal diagnostics |
+| `stratum-org/stratum-open` | [#463](https://github.com/stratum-org/stratum-open/pull/463) | Exclude test suites (`*_tests.*`, `tests.rs`) from hotspot source analysis |
+| `Rynia/wirepulse` | [#55](https://github.com/Rynia/wirepulse/pull/55) / [#57](https://github.com/Rynia/wirepulse/pull/57)–[#59](https://github.com/Rynia/wirepulse/pull/59) | Mermaid parser enhancements, inline labels & edge-arrow parsing |
 | `saftman/streamkit` | [#11](https://github.com/saftman/streamkit/pull/11) | CLI integration tests for `brb --out`, `--image`, and exit codes |
 | `harsha6107/mcp-hitl-guard` | [#96](https://github.com/harsha6107/mcp-hitl-guard/pull/96) | Fail-closed security guard on non-string `workspace_param` |
 | `Siddhant-K-code/agent-trace` | [#879](https://github.com/Siddhant-K-code/agent-trace/pull/879) | Security redaction for Docker Hub access tokens (`dckr_pat_`, `dckr_oat_`) |
