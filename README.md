@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e293b,100:0ea5e9&height=200&section=header&text=El%20Mehdi%20Bajji&fontSize=46&fontColor=f8fafc&fontAlignY=38&desc=AI%20%26%20Full-Stack%20Engineer%20%E2%80%A2%2050%2B%20Merged%20Open-Source%20PRs&descAlignY=60&descSize=18" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e293b,100:0ea5e9&height=200&section=header&text=El%20Mehdi%20Bajji&fontSize=46&fontColor=f8fafc&fontAlignY=38&desc=AI%20and%20Full-Stack%20Engineer%20-%2050%2B%20Merged%20PRs&descAlignY=60&descSize=18" width="100%" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&width=760&lines=50%2B+Merged+PRs+Across+30%2B+Open-Source+Repositories;Edge-Quantized+Healthcare+AI+%26+Medical+Imaging;Production+Python%2C+TypeScript%2C+Rust+%26+CI%2FCD+Hardening;Open+to+AI%2C+Full-Stack+%26+Software+Engineering+Roles" alt="Typing SVG" />
 
