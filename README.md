@@ -57,26 +57,26 @@
 <table>
   <tr>
     <td width="55%" align="center">
-      <img src="https://github-stats-extended.vercel.app/api?username=elmehdibajji45-lang&include_all_commits=true&show=reviews,discussions_started,discussions_answered,prs_merged,prs_merged_percentage&rank_icon=percentile&show_icons=true&hide_border=true&theme=tokyonight&cache_seconds=1800&v=20261227" alt="Extended GitHub Stats" width="100%" />
+      <img src="https://github-stats-extended.vercel.app/api?username=elmehdibajji45-lang&include_all_commits=true&show=reviews,discussions_started,discussions_answered,prs_merged,prs_merged_percentage&rank_icon=percentile&show_icons=true&hide_border=true&theme=tokyonight&cache_seconds=1800&v=202612271848" alt="Extended GitHub Stats" width="100%" />
     </td>
     <td width="45%" align="center">
-      <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=elmehdibajji45-lang&layout=compact&hide_border=true&theme=tokyonight&cache_seconds=1800&v=20261227" alt="Top Languages" width="100%" />
+      <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=elmehdibajji45-lang&layout=compact&hide_border=true&theme=tokyonight&cache_seconds=1800&v=202612271848" alt="Top Languages" width="100%" />
     </td>
   </tr>
 </table>
 
 <p>
-  <img src="https://streak-stats.demolab.com/?user=elmehdibajji45-lang&theme=tokyonight&hide_border=true&v=20261227" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com/?user=elmehdibajji45-lang&theme=tokyonight&hide_border=true&v=202612271848" alt="GitHub Streak" />
 </p>
 
 <p>
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=elmehdibajji45-lang&theme=tokyonight&v=20261227" alt="GitHub Activity Summary" width="100%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=elmehdibajji45-lang&theme=tokyonight&v=202612271848" alt="GitHub Activity Summary" width="100%" />
 </p>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/elmehdibajji45-lang/elmehdibajji45-lang/output/github-snake-dark.svg?v=20261227" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/elmehdibajji45-lang/elmehdibajji45-lang/output/github-snake.svg?v=20261227" />
-  <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/elmehdibajji45-lang/elmehdibajji45-lang/output/github-snake-dark.svg?v=20261227" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/elmehdibajji45-lang/elmehdibajji45-lang/output/github-snake-dark.svg?v=202612271848" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/elmehdibajji45-lang/elmehdibajji45-lang/output/github-snake.svg?v=202612271848" />
+  <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/elmehdibajji45-lang/elmehdibajji45-lang/output/github-snake-dark.svg?v=202612271848" width="100%" />
 </picture>
 
 </div>
@@ -119,8 +119,8 @@
 | `blixtrade/multichain-rug-checker` | [#9](https://github.com/blixtrade/multichain-rug-checker/pull/9) / [#10](https://github.com/blixtrade/multichain-rug-checker/pull/10) | Add Abstract & Unichain registries + `--stdin` batch pipeline |
 | `mikomiel/merge-guard` | [#214](https://github.com/mikomiel/merge-guard/pull/214) / [#232](https://github.com/mikomiel/merge-guard/pull/232) / [#233](https://github.com/mikomiel/merge-guard/pull/233) | Python 3.11+ CLI guard, boolean run ID rejection & refusal diagnostics |
 | `stratum-org/stratum-open` | [#463](https://github.com/stratum-org/stratum-open/pull/463) | Exclude test suites (`*_tests.*`, `tests.rs`) from hotspot source analysis |
-| `Rynia/wirepulse` | [#55](https://github.com/Rynia/wirepulse/pull/55) / [#57](https://github.com/Rynia/wirepulse/pull/57)–[#59](https://github.com/Rynia/wirepulse/pull/59) | Mermaid parser enhancements, inline labels & edge-arrow parsing |
-| `saftman/streamkit` | [#11](https://github.com/saftman/streamkit/pull/11) | CLI integration tests for `brb --out`, `--image`, and exit codes |
+| `Rynia/wirepulse` | [#55](https://github.com/Rynia/wirepulse/pull/55) / [#57](https://github.com/Rynia/wirepulse/pull/57)–[#59](https://github.com/Rynia/wirepulse/pull/59) / [#70](https://github.com/Rynia/wirepulse/pull/70) | Linear-time NFA workspace globs & Mermaid parser enhancements |
+| `saftman/streamkit` | [#11](https://github.com/saftman/streamkit/pull/11) / [#158](https://github.com/saftman/streamkit/pull/158) / [#170](https://github.com/saftman/streamkit/pull/170) / [#217](https://github.com/saftman/streamkit/pull/217) | Local SSH tunnel metrics, `--text-source` CLI & Windows OBS verification |
 | `harsha6107/mcp-hitl-guard` | [#96](https://github.com/harsha6107/mcp-hitl-guard/pull/96) | Fail-closed security guard on non-string `workspace_param` |
 | `Siddhant-K-code/agent-trace` | [#879](https://github.com/Siddhant-K-code/agent-trace/pull/879) | Security redaction for Docker Hub access tokens (`dckr_pat_`, `dckr_oat_`) |
 | `safetrustcr/backend-SafeTrust` | [#980](https://github.com/safetrustcr/backend-SafeTrust/pull/980) | CI/CD job timeouts & PR-safe concurrency across all workflows |
