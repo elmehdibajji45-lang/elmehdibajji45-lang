@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e293b,100:0ea5e9&height=200&section=header&text=El%20Mehdi%20Bajji&fontSize=46&fontColor=f8fafc&fontAlignY=38&desc=Healthcare%20AI%20and%20Open-Source%20Engineering&descAlignY=60&descSize=18" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=900&color=38BDF8&center=true&vCenter=true&width=720&lines=Building+Offline+Medical+Imaging+AI;46%2B+Merged+Open-Source+PRs;Open+to+AI+and+Healthcare+Internships" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=900&color=38BDF8&center=true&vCenter=true&width=720&lines=Building+Offline+Medical+Imaging+AI;47%2B+Merged+Open-Source+PRs;Open+to+AI+and+Healthcare+Internships" alt="Typing SVG" />
 
 <p>
   <a href="https://elmehdibajji45-lang.github.io"><img src="https://img.shields.io/badge/Portfolio-elmehdibajji45--lang.github.io-0ea5e9?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
@@ -19,7 +19,7 @@
 
 - **Digital & AI Engineering Student** based in **Morocco**, focused on **Healthcare AI**, **Edge-Quantized Medical Imaging**, and **Reliable Production Software**.
 - **Flagship Build:** [MedVision-Quant-2027](https://github.com/elmehdibajji45-lang/MedVision-Quant-2027) — 100% offline multi-modal medical imaging, 4D predictive digital twin & edge-quantized clinical workstation engineered to run on 4GB VRAM GPUs.
-- **Open-Source Track Record:** **46+ merged pull requests** across Python, TypeScript/JavaScript, Rust tooling, CI/CD security, and developer SDKs.
+- **Open-Source Track Record:** **47+ merged pull requests** across Python, TypeScript/JavaScript, Rust tooling, CI/CD security, and developer SDKs.
 
 ---
 
@@ -98,7 +98,7 @@
       <a href="https://github.com/elmehdibajji45-lang/MedVision-Quant-2027">&rarr; View Repository</a>
     </td>
     <td width="50%" valign="top">
-      <h3>Open-Source Engineering (46+ Merged PRs)</h3>
+      <h3>Open-Source Engineering (47+ Merged PRs)</h3>
       <p>Production fixes, security redaction, input boundary validation, CLI reliability, and CI/CD hardening shipped across 44+ active open-source repositories.</p>
       <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white" />
       <img src="https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white" />
@@ -120,7 +120,7 @@
 | `mikomiel/merge-guard` | [#214](https://github.com/mikomiel/merge-guard/pull/214) / [#232](https://github.com/mikomiel/merge-guard/pull/232) / [#233](https://github.com/mikomiel/merge-guard/pull/233) | Python 3.11+ CLI guard, boolean run ID rejection & refusal diagnostics |
 | `stratum-org/stratum-open` | [#463](https://github.com/stratum-org/stratum-open/pull/463) | Exclude test suites (`*_tests.*`, `tests.rs`) from hotspot source analysis |
 | `Rynia/wirepulse` | [#55](https://github.com/Rynia/wirepulse/pull/55) / [#57](https://github.com/Rynia/wirepulse/pull/57)–[#59](https://github.com/Rynia/wirepulse/pull/59) / [#70](https://github.com/Rynia/wirepulse/pull/70) | Linear-time NFA workspace globs & Mermaid parser enhancements |
-| `saftman/streamkit` | [#11](https://github.com/saftman/streamkit/pull/11) / [#158](https://github.com/saftman/streamkit/pull/158) / [#170](https://github.com/saftman/streamkit/pull/170) / [#217](https://github.com/saftman/streamkit/pull/217) | Local SSH tunnel metrics, `--text-source` CLI & Windows OBS verification |
+| `saftman/streamkit` | [#11](https://github.com/saftman/streamkit/pull/11) / [#158](https://github.com/saftman/streamkit/pull/158) / [#170](https://github.com/saftman/streamkit/pull/170) / [#217](https://github.com/saftman/streamkit/pull/217) / [#221](https://github.com/saftman/streamkit/pull/221) | Portable OBS Windows, local SSH tunnel metrics & `--text-source` CLI |
 | `harsha6107/mcp-hitl-guard` | [#96](https://github.com/harsha6107/mcp-hitl-guard/pull/96) | Fail-closed security guard on non-string `workspace_param` |
 | `Siddhant-K-code/agent-trace` | [#879](https://github.com/Siddhant-K-code/agent-trace/pull/879) | Security redaction for Docker Hub access tokens (`dckr_pat_`, `dckr_oat_`) |
 | `safetrustcr/backend-SafeTrust` | [#980](https://github.com/safetrustcr/backend-SafeTrust/pull/980) | CI/CD job timeouts & PR-safe concurrency across all workflows |
