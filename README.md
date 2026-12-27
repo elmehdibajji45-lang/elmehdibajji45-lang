@@ -7,7 +7,7 @@
 <p>
   <a href="https://elmehdibajji45-lang.github.io"><img src="https://img.shields.io/badge/Portfolio-elmehdibajji45--lang.github.io-0ea5e9?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
   <img src="https://komarev.com/ghpvc/?username=elmehdibajji45-lang&color=0ea5e9&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile Views" />
-  <img src="https://img.shields.io/github/followers/elmehdibajji45-lang?color=1e293b&labelColor=0f172a&style=for-the-badge&logo=github" alt="Followers" />
+  <a href="https://github.com/pulls?q=is%3Apr+author%3Aelmehdibajji45-lang+is%3Amerged"><img src="https://img.shields.io/badge/50%2B_Merged_PRs-1e293b?labelColor=0f172a&style=for-the-badge&logo=github&logoColor=white" alt="50+ Merged PRs" /></a>
   <img src="https://img.shields.io/badge/Open_to-AI_%2F_Healthcare_Internships-10b981?style=for-the-badge&logo=target&logoColor=white" alt="Internships" />
 </p>
 
@@ -65,9 +65,16 @@
   </tr>
 </table>
 
-<p>
-  <img src="https://streak-stats.demolab.com/?user=elmehdibajji45-lang&theme=tokyonight&hide_border=true&v=202612272059" alt="GitHub Streak" />
-</p>
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=elmehdibajji45-lang&theme=tokyonight&v=202612272104" alt="GitHub Stats Summary" width="100%" />
+    </td>
+    <td width="50%" align="center">
+      <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=elmehdibajji45-lang&theme=tokyonight&utcOffset=1&v=202612272104" alt="Productive Time" width="100%" />
+    </td>
+  </tr>
+</table>
 
 <p>
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=elmehdibajji45-lang&theme=tokyonight&v=202612272059" alt="GitHub Activity Summary" width="100%" />
