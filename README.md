@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e293b,100:0ea5e9&height=200&section=header&text=El%20Mehdi%20Bajji&fontSize=46&fontColor=f8fafc&fontAlignY=38&desc=Healthcare%20AI%20and%20Open-Source%20Engineering&descAlignY=60&descSize=18" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=900&color=38BDF8&center=true&vCenter=true&width=720&lines=Building+Offline+Medical+Imaging+AI;42%2B+Merged+Open-Source+PRs;Open+to+AI+and+Healthcare+Internships" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=900&color=38BDF8&center=true&vCenter=true&width=720&lines=Building+Offline+Medical+Imaging+AI;43%2B+Merged+Open-Source+PRs;Open+to+AI+and+Healthcare+Internships" alt="Typing SVG" />
 
 <p>
   <a href="https://elmehdibajji45-lang.github.io"><img src="https://img.shields.io/badge/Portfolio-elmehdibajji45--lang.github.io-0ea5e9?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
@@ -19,7 +19,7 @@
 
 - **Digital & AI Engineering Student** based in **Morocco**, focused on **Healthcare AI**, **Edge-Quantized Medical Imaging**, and **Reliable Production Software**.
 - **Flagship Build:** [MedVision-Quant-2027](https://github.com/elmehdibajji45-lang/MedVision-Quant-2027) — 100% offline multi-modal medical imaging, 4D predictive digital twin & edge-quantized clinical workstation engineered to run on 4GB VRAM GPUs.
-- **Open-Source Track Record:** **42+ merged pull requests** across Python, TypeScript/JavaScript, Rust tooling, CI/CD security, and developer SDKs.
+- **Open-Source Track Record:** **43+ merged pull requests** across Python, TypeScript/JavaScript, Rust tooling, CI/CD security, and developer SDKs.
 
 ---
 
@@ -98,7 +98,7 @@
       <a href="https://github.com/elmehdibajji45-lang/MedVision-Quant-2027">&rarr; View Repository</a>
     </td>
     <td width="50%" valign="top">
-      <h3>Open-Source Engineering (42+ Merged PRs)</h3>
+      <h3>Open-Source Engineering (43+ Merged PRs)</h3>
       <p>Production fixes, security redaction, input boundary validation, CLI reliability, and CI/CD hardening shipped across 44+ active open-source repositories.</p>
       <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white" />
       <img src="https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white" />
