@@ -57,26 +57,26 @@
 <table>
   <tr>
     <td width="55%" align="center">
-      <img src="https://github-stats-extended.vercel.app/api?username=elmehdibajji45-lang&include_all_commits=true&show=reviews,discussions_started,discussions_answered,prs_merged,prs_merged_percentage&rank_icon=percentile&show_icons=true&hide_border=true&theme=tokyonight&cache_seconds=1800&v=202612271848" alt="Extended GitHub Stats" width="100%" />
+      <img src="https://github-stats-extended.vercel.app/api?username=elmehdibajji45-lang&include_all_commits=true&show=reviews,discussions_started,discussions_answered,prs_merged,prs_merged_percentage&rank_icon=percentile&show_icons=true&hide_border=true&theme=tokyonight&cache_seconds=1800&v=202612272059" alt="Extended GitHub Stats" width="100%" />
     </td>
     <td width="45%" align="center">
-      <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=elmehdibajji45-lang&layout=compact&hide_border=true&theme=tokyonight&cache_seconds=1800&v=202612271848" alt="Top Languages" width="100%" />
+      <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=elmehdibajji45-lang&layout=compact&hide_border=true&theme=tokyonight&cache_seconds=1800&v=202612272059" alt="Top Languages" width="100%" />
     </td>
   </tr>
 </table>
 
 <p>
-  <img src="https://streak-stats.demolab.com/?user=elmehdibajji45-lang&theme=tokyonight&hide_border=true&v=202612271848" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com/?user=elmehdibajji45-lang&theme=tokyonight&hide_border=true&v=202612272059" alt="GitHub Streak" />
 </p>
 
 <p>
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=elmehdibajji45-lang&theme=tokyonight&v=202612271848" alt="GitHub Activity Summary" width="100%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=elmehdibajji45-lang&theme=tokyonight&v=202612272059" alt="GitHub Activity Summary" width="100%" />
 </p>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/elmehdibajji45-lang/elmehdibajji45-lang/output/github-snake-dark.svg?v=202612271848" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/elmehdibajji45-lang/elmehdibajji45-lang/output/github-snake.svg?v=202612271848" />
-  <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/elmehdibajji45-lang/elmehdibajji45-lang/output/github-snake-dark.svg?v=202612271848" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/elmehdibajji45-lang/elmehdibajji45-lang/output/github-snake-dark.svg?v=202612272059" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/elmehdibajji45-lang/elmehdibajji45-lang/output/github-snake.svg?v=202612272059" />
+  <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/elmehdibajji45-lang/elmehdibajji45-lang/output/github-snake-dark.svg?v=202612272059" width="100%" />
 </picture>
 
 </div>
