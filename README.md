@@ -18,7 +18,7 @@
 ### Why Hire Me
 
 - **Proven Production Velocity:** **50+ merged pull requests** across **30+ active open-source repositories** — shipping tested features, linear-time algorithms, security fixes, and CI/CD hardening reviewed by maintainers worldwide.
-- **Healthcare AI & Edge Optimization:** Engineering **MedVision-Quant 2027**, an offline multi-modal medical imaging workstation and 4D predictive digital twin quantized to run on **4GB VRAM** consumer GPUs.
+- **Healthcare AI & Neuro-Symbolic Systems:** Engineering **VoxPulse AI** (local vocal-biomarker ML + SWI-Prolog expert system + clinical FAISS/Ollama RAG) and **MedVision-Quant 2027** (offline multi-modal medical imaging & 4D digital twin quantized for **4GB VRAM** GPUs).
 - **End-to-End Full-Stack & Automation:** Building production TypeScript/Next.js, Python/FastAPI, and Rust/CLI systems with strict input validation, secret redaction, HMAC-signed webhooks, and deterministic test suites.
 
 ---
@@ -27,7 +27,16 @@
 
 <table width="100%">
   <tr>
-    <td width="33.3%" valign="top">
+    <td width="50%" valign="top">
+      <h3>VoxPulse AI</h3>
+      <p>100% local Neuro-Symbolic Healthcare AI platform unifying 43 vocal biomarkers (ML + SNR quality gate), a SWI-Prolog First-Order Logic expert system, and a local FAISS/Ollama clinical RAG.</p>
+      <img src="https://img.shields.io/badge/Python-3670A0?style=flat&logo=python&logoColor=ffdd54" alt="Python" />
+      <img src="https://img.shields.io/badge/SWI--Prolog-8b5cf6?style=flat" alt="SWI-Prolog" />
+      <img src="https://img.shields.io/badge/Local_RAG-10b981?style=flat" alt="Local RAG" />
+      <br /><br />
+      <a href="https://github.com/elmehdibajji45-lang/voxpulse-ai">&rarr; View Repository</a>
+    </td>
+    <td width="50%" valign="top">
       <h3>MedVision-Quant 2027</h3>
       <p>100% offline multi-modal medical imaging workstation with 4D predictive digital twin modeling and edge-quantized inference tuned for 4GB VRAM GPUs.</p>
       <img src="https://img.shields.io/badge/Python-3670A0?style=flat&logo=python&logoColor=ffdd54" alt="Python" />
@@ -36,7 +45,9 @@
       <br /><br />
       <a href="https://github.com/elmehdibajji45-lang/MedVision-Quant-2027">&rarr; View Repository</a>
     </td>
-    <td width="33.3%" valign="top">
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <h3>LendLoop</h3>
       <p>Real-time lending & workflow automation platform built with Next.js, TypeScript, Convex, Clerk auth, and HMAC-SHA256 signed n8n webhooks.</p>
       <img src="https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white" alt="Next.js" />
@@ -45,7 +56,7 @@
       <br /><br />
       <a href="https://github.com/elmehdibajji45-lang/lendloop">&rarr; View Repository</a>
     </td>
-    <td width="33.3%" valign="top">
+    <td width="50%" valign="top">
       <h3>50+ Open-Source PRs</h3>
       <p>Verified production fixes, security redaction, CLI tooling, NFA glob matching, and CI hardening merged across 30+ independent repositories.</p>
       <img src="https://img.shields.io/badge/Rust-000000?style=flat&logo=rust&logoColor=white" alt="Rust" />
