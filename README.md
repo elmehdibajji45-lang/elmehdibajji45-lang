@@ -1,12 +1,12 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e293b,100:0ea5e9&height=200&section=header&text=El%20Mehdi%20Bajji&fontSize=46&fontColor=f8fafc&fontAlignY=38&desc=AI%20and%20Full-Stack%20Engineer%20-%2055%2B%20Merged%20PRs&descAlignY=60&descSize=18" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e293b,100:0ea5e9&height=200&section=header&text=El%20Mehdi%20Bajji&fontSize=46&fontColor=f8fafc&fontAlignY=38&desc=AI%20and%20Full-Stack%20Engineer%20-%2060%2B%20Merged%20PRs&descAlignY=60&descSize=18" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&width=760&lines=55%2B+Merged+PRs+Across+30%2B+Open-Source+Repositories;Edge-Quantized+Healthcare+AI+%26+Medical+Imaging;Production+Python%2C+TypeScript%2C+Rust+%26+CI%2FCD+Hardening;Open+to+AI%2C+Full-Stack+%26+Software+Engineering+Roles" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&width=760&lines=60%2B+Merged+PRs+Across+30%2B+Open-Source+Repositories;Edge-Quantized+Healthcare+AI+%26+Medical+Imaging;Production+Python%2C+TypeScript%2C+Rust+%26+CI%2FCD+Hardening;Open+to+AI%2C+Full-Stack+%26+Software+Engineering+Roles" alt="Typing SVG" />
 
 <p>
   <a href="https://elmehdibajji45-lang.github.io"><img src="https://img.shields.io/badge/Portfolio-elmehdibajji45--lang.github.io-0ea5e9?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://github.com/pulls?q=is%3Apr+author%3Aelmehdibajji45-lang+is%3Amerged"><img src="https://img.shields.io/badge/55%2B_Merged_PRs-1e293b?labelColor=0f172a&style=for-the-badge&logo=github&logoColor=white" alt="55+ Merged PRs" /></a>
+  <a href="https://github.com/pulls?q=is%3Apr+author%3Aelmehdibajji45-lang+is%3Amerged"><img src="https://img.shields.io/badge/60%2B_Merged_PRs-1e293b?labelColor=0f172a&style=for-the-badge&logo=github&logoColor=white" alt="60+ Merged PRs" /></a>
   <a href="mailto:elmehdibajji45@gmail.com"><img src="https://img.shields.io/badge/Open_to-Internships_%26_Remote_Roles-10b981?style=for-the-badge&logo=gmail&logoColor=white" alt="Open to Work" /></a>
   <img src="https://komarev.com/ghpvc/?username=elmehdibajji45-lang&color=0ea5e9&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile Views" />
 </p>
@@ -17,7 +17,7 @@
 
 ### Why Hire Me
 
-- **Proven Production Velocity:** **55+ merged pull requests** across **30+ active open-source repositories** — shipping tested features, linear-time algorithms, security fixes, and CI/CD hardening reviewed by maintainers worldwide.
+- **Proven Production Velocity:** **60+ merged pull requests** across **30+ active open-source repositories** — shipping tested features, linear-time algorithms, security fixes, and CI/CD hardening reviewed by maintainers worldwide.
 - **Healthcare AI & Neuro-Symbolic Systems:** Engineering **VoxPulse AI** (local vocal-biomarker ML + SWI-Prolog expert system + clinical FAISS/Ollama RAG) and **MedVision-Quant 2027** (offline multi-modal medical imaging & 4D digital twin quantized for **4GB VRAM** GPUs).
 - **End-to-End Full-Stack & Automation:** Building production TypeScript/Next.js, Python/FastAPI, and Rust/CLI systems with strict input validation, secret redaction, HMAC-signed webhooks, and deterministic test suites.
 
