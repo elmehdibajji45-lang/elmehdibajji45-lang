@@ -118,7 +118,7 @@
 <table>
   <tr>
     <td width="55%" align="center">
-      <img src="https://github-stats-extended.vercel.app/api?username=elmehdibajji45-lang&include_all_commits=true&show=reviews,discussions_started,discussions_answered,prs_merged,prs_merged_percentage&rank_icon=percentile&show_icons=true&hide_border=true&theme=tokyonight&cache_seconds=1800&v=202612291635" alt="Extended GitHub Stats" width="100%" />
+      <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=elmehdibajji45-lang&theme=tokyonight&v=202612291638" alt="GitHub Stats" width="100%" />
     </td>
     <td width="45%" align="center">
       <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=elmehdibajji45-lang&layout=compact&hide_border=true&theme=tokyonight&cache_seconds=1800&v=202612291635" alt="Top Languages" width="100%" />
