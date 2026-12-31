@@ -1,12 +1,12 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e293b,100:0ea5e9&height=200&section=header&text=El%20Mehdi%20Bajji&fontSize=46&fontColor=f8fafc&fontAlignY=38&desc=AI%20and%20Full-Stack%20Engineer%20-%2064%20Merged%20PRs&descAlignY=60&descSize=18" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e293b,100:0ea5e9&height=200&section=header&text=El%20Mehdi%20Bajji&fontSize=46&fontColor=f8fafc&fontAlignY=38&desc=AI%20and%20Full-Stack%20Engineer%20-%2066%20Merged%20PRs&descAlignY=60&descSize=18" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&width=760&lines=64+Merged+PRs+Across+34%2B+Open-Source+Repositories;Edge-Quantized+Healthcare+AI+%26+Medical+Imaging;Production+Python%2C+TypeScript%2C+Rust+%26+CI%2FCD+Hardening;Open+to+AI%2C+Full-Stack+%26+Software+Engineering+Roles" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&width=760&lines=66+Merged+PRs+Across+35%2B+Open-Source+Repositories;Edge-Quantized+Healthcare+AI+%26+Medical+Imaging;Production+Python%2C+TypeScript%2C+Rust+%26+CI%2FCD+Hardening;Open+to+AI%2C+Full-Stack+%26+Software+Engineering+Roles" alt="Typing SVG" />
 
 <p>
   <a href="https://elmehdibajji45-lang.github.io"><img src="https://img.shields.io/badge/Portfolio-elmehdibajji45--lang.github.io-0ea5e9?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://github.com/pulls?q=is%3Apr+author%3Aelmehdibajji45-lang+is%3Amerged"><img src="https://img.shields.io/badge/64_Merged_PRs-1e293b?labelColor=0f172a&style=for-the-badge&logo=github&logoColor=white" alt="64 Merged PRs" /></a>
+  <a href="https://github.com/pulls?q=is%3Apr+author%3Aelmehdibajji45-lang+is%3Amerged"><img src="https://img.shields.io/badge/66_Merged_PRs-1e293b?labelColor=0f172a&style=for-the-badge&logo=github&logoColor=white" alt="66 Merged PRs" /></a>
   <a href="mailto:elmehdibajji45@gmail.com"><img src="https://img.shields.io/badge/Open_to-Internships_%26_Remote_Roles-10b981?style=for-the-badge&logo=gmail&logoColor=white" alt="Open to Work" /></a>
   <img src="https://komarev.com/ghpvc/?username=elmehdibajji45-lang&color=0ea5e9&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile Views" />
 </p>
@@ -17,7 +17,7 @@
 
 ### Why Hire Me
 
-- **Proven Production Velocity:** **64 merged pull requests** across **34+ active open-source repositories** — shipping tested features, linear-time algorithms, security fixes, and CI/CD hardening reviewed by maintainers worldwide.
+- **Proven Production Velocity:** **66 merged pull requests** across **35+ active open-source repositories** — shipping tested features, linear-time algorithms, security fixes, and CI/CD hardening reviewed by maintainers worldwide.
 - **Healthcare AI & Neuro-Symbolic Systems:** Engineering **VoxPulse AI** (local vocal-biomarker ML + SWI-Prolog expert system + clinical FAISS/Ollama RAG) and **MedVision-Quant 2027** (offline multi-modal medical imaging & 4D digital twin quantized for **4GB VRAM** GPUs).
 - **End-to-End Full-Stack & Automation:** Building production TypeScript/Next.js, Python/FastAPI, and Rust/CLI systems with strict input validation, secret redaction, HMAC-signed webhooks, and deterministic test suites.
 
@@ -57,8 +57,8 @@
       <a href="https://github.com/elmehdibajji45-lang/lendloop">&rarr; View Repository</a>
     </td>
     <td width="50%" valign="top">
-      <h3>64+ Open-Source PRs</h3>
-      <p>Verified production fixes, security redaction, CLI tooling, NFA glob matching, and CI hardening merged across 34+ independent repositories.</p>
+      <h3>66+ Open-Source PRs</h3>
+      <p>Verified production fixes, security redaction, CLI tooling, NFA glob matching, and CI hardening merged across 35+ independent repositories.</p>
       <img src="https://img.shields.io/badge/Rust-000000?style=flat&logo=rust&logoColor=white" alt="Rust" />
       <img src="https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white" alt="FastAPI" />
       <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white" alt="GitHub Actions" />
@@ -108,6 +108,7 @@
 | **Full-Stack & SDKs** | `cryptuon/switchboard` · `fukubie/Nabeh` | [#68](https://github.com/cryptuon/switchboard/pull/68) · [#129](https://github.com/fukubie/Nabeh/pull/129)/[#130](https://github.com/fukubie/Nabeh/pull/130) | Dynamic `ConnectorFactory` CLI & UI save-error surfacing |
 | **Memory & Knowledge Graphs** | `Sudhan-io/Caelus` | [#98](https://github.com/Sudhan-io/Caelus/pull/98)–[#102](https://github.com/Sudhan-io/Caelus/pull/102) / [#108](https://github.com/Sudhan-io/Caelus/pull/108) | Obsidian vault KG indexing, quarantine & frontmatter parsing |
 | **IDE & Developer Tooling** | `BenCoden/code-tasks` · `aeonmediagroup/viska` | [#22](https://github.com/BenCoden/code-tasks/pull/22)/[#24](https://github.com/BenCoden/code-tasks/pull/24)/[#25](https://github.com/BenCoden/code-tasks/pull/25) · [#15](https://github.com/aeonmediagroup/viska/pull/15) | VS Code task owner assignment, cursor tracking & cross-platform CLI fixes |
+| **AI Agent Platforms** | `dreamshiftdev/dreamshift` | [#9101](https://github.com/dreamshiftdev/dreamshift/pull/9101) | Unified local-browser share-link routing via `routeLink` |
 
 ---
 
